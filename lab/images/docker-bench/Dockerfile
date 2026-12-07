@@ -1,5 +1,5 @@
 # docker-bench-security construido desde un commit fijado: la imagen publicada en Docker Hub está desactualizada.
-FROM alpine:3.24.2@sha256:294b683cb724975bec92580e1e685676bd4b50bda910ddb8c51d4cabeaec77e6
+FROM alpine:3.25.0@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 ARG DOCKER_BENCH_COMMIT=154869da6418089decf7e1ab0cfca0e1cdfc5c49
 ARG DOCKER_BENCH_SHA256=31b29ac13d36a4cfc155bd5c434ca09dad54518da162f860fba1eda2b6aefcc2
