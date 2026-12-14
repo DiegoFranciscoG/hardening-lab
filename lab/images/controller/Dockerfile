@@ -36,7 +36,7 @@ RUN curl -fsSLo ssg.zip "https://github.com/ComplianceAsCode/content/releases/do
  && unzip -q -j ssg.zip "*/ssg-ubuntu2404-ds.xml" -d ssg \
  && rm ssg.zip
 
-FROM ghcr.io/astral-sh/uv:0.12.23@sha256:61d393e44e249f2e4b526b6c7ddcecce245946826e608e11c93ad4f5bba55b21 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.15@sha256:9e1afff0fa28872489c48436636abdb8b81f1a7cb4ad2052e73cb28b834f0027 AS uv
 
 FROM python:3.14.8-slim-trixie@sha256:c3e521df8b2b498a7a682e7e18676771cb80c6b75b8699af886b2d554ce40151
 
