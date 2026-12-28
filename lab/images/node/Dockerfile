@@ -1,6 +1,6 @@
 # Nodo del laboratorio: emula un servidor Ubuntu 24.04 "recién instalado" (estado baseline).
 # Un solo Dockerfile para los tres roles; LAB_ROLE decide el servicio (nginx, PostgreSQL o fail2ban).
-FROM ubuntu:noble-20260917@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55
+FROM ubuntu:noble-20261214@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09
 
 ARG LAB_ROLE=bastion
 # Snapshot del archivo de Ubuntu con la misma fecha que la imagen base: versiones de paquetes reproducibles.
